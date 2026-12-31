@@ -1,0 +1,18 @@
+{
+  "api": 1,
+  "id": "mardo.ode-phase-portrait",
+  "name": "Phase Portrait",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "description": "Solve coupled ODEs offline with RK4 or adaptive RK45. Inspect conservation, classify equilibria and copy time series or phase portraits as SVG.",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.md", "*.markdown"],
+  "permissions": ["clipboard"],
+  "commands": [
+    {"id": "phase.solve", "title": "Phase Portrait — Solve block"},
+    {"id": "phase.copy", "title": "Phase Portrait — Copy solution as JSON"},
+    {"id": "phase.series", "title": "Phase Portrait — Copy time series SVG"},
+    {"id": "phase.field", "title": "Phase Portrait — Copy phase portrait SVG"}
+  ]
+}
